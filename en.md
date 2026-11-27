@@ -106,6 +106,14 @@ incorrect positions. Built with Python.
 
 🔗 [View project](https://github.com/davi-furtado/LETRIMAX)
 
+### 🃏 Bisca
+
+A terminal-based Bisca card game built with Python. Play against the computer,
+track the score, and enable debug mode to see the opponent's cards and
+decisions.
+
+🔗 [View project](https://github.com/davi-furtado/bisca)
+
 ### 💻 Portfolio
 
 Responsive personal website built with HTML, CSS, and Bootstrap, featuring a

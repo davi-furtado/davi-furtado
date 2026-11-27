@@ -111,6 +111,14 @@ letras corretas e posições incorretas. Desenvolvido em Python.
 
 🔗 [Ver projeto](https://github.com/davi-furtado/LETRIMAX)
 
+### 🃏 Bisca
+
+Jogo de cartas Bisca para terminal, desenvolvido em Python. Permite jogar
+contra o computador, acompanha a pontuação e inclui modo de depuração com as
+cartas e decisões do adversário.
+
+🔗 [Ver projeto](https://github.com/davi-furtado/bisca)
+
 ### 💻 Portfólio
 
 Site pessoal responsivo desenvolvido com HTML, CSS e Bootstrap, com suporte a português e inglês e apresentação dos meus projetos e
