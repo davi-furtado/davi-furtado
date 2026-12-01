@@ -24,6 +24,9 @@ Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)
 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+
 ### 📊 Dados e formatos
 
 - Pandas
@@ -88,13 +91,11 @@ Estas são algumas tecnologias que pretendo estudar nos próximos anos:
 - React Router
 - Next.js
 - React Bootstrap
-- Material UI
 - React Native
 - React Navigation
 
 ### Plataformas e aplicações
 
-- Docker
 - Express
 - Docusaurus
 - Electron
