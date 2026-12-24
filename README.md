@@ -1,6 +1,6 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **2º ano do Curso Técnico em Informática Integrado ao Ensino Médio** e tenho interesse principalmente em desenvolvimento web, desenvolvimento backend e Python.
+Sou estudante do **2º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Tenho interesse principalmente em desenvolvimento web, desenvolvimento backend e Python.
 
 Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas.
 
@@ -26,6 +26,7 @@ Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos 
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 
 ### 📊 Dados e formatos
 
@@ -45,6 +46,8 @@ Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 Além disso, utilizo ferramentas como:
 
@@ -83,7 +86,6 @@ Estas são algumas tecnologias que pretendo estudar nos próximos anos:
 
 - Tailwind CSS
 - TypeScript
-- Astro
 - shadcn/ui
 
 ### Ecossistema React
@@ -99,6 +101,31 @@ Estas são algumas tecnologias que pretendo estudar nos próximos anos:
 - Express
 - Docusaurus
 - Electron
+
+---
+
+## 📄 Artigo publicado
+
+**[Explorando o Movimento em Plano Inclinado por Meio da Robótica Educacional e do Pensamento Computacional](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)**
+
+Resumo expandido em coautoria, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+
+---
+
+## 🏅 Conquistas
+
+- **OBA** (Olimpíada Brasileira de Astronomia e Astronáutica): medalha de prata em 2024 e 2025 e de bronze em 2026
+- **OBMEP** (Olimpíada Brasileira de Matemática das Escolas Públicas): medalha de bronze regional (RJ) e menção honrosa em 2025 e 2026
+- **IV Campeonato de Sumô de Robôs** (2025): equipe campeã na modalidade controlada e vice-campeã na autônoma
+
+---
+
+## 🎤 Minicursos ministrados
+
+Ambos no IFF Bom Jesus, com Gabriel Dias:
+
+- **FastAPI**, na XIV Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
+- **Pandas na prática: usando Python para análise de dados**, na XIII Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) e [notícia do IFF](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez)
 
 ---
 
