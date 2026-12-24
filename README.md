@@ -149,7 +149,7 @@ cartas e decisões do adversário.
 
 ### 💻 Portfólio
 
-Site pessoal responsivo desenvolvido com HTML, CSS e Bootstrap, com suporte a português e inglês e apresentação dos meus projetos e
+Site pessoal responsivo desenvolvido com HTML, CSS e Bootstrap, com modo escuro por padrão, suporte a português e inglês e apresentação dos meus projetos e
 tecnologias.
 
 🔗 [Ver projeto](https://github.com/davi-furtado/davi-furtado.github.io)
