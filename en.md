@@ -145,7 +145,8 @@ decisions.
 ### 💻 Portfolio
 
 Responsive personal website built with HTML, CSS, and Bootstrap, featuring
-Portuguese and English support and an overview of my projects and technologies.
+dark mode by default, Portuguese and English support, and an overview of my
+projects and technologies.
 
 🔗 [View project](https://github.com/davi-furtado/davi-furtado.github.io)
 
