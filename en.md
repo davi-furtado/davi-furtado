@@ -1,6 +1,6 @@
 <h1 align="right">👋 Hi, I'm Davi!</h1>
 
-I am a **second-year student in a technical high school program in Information Technology**. I am especially interested in web development, backend development, and Python.
+I am a **second-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I am especially interested in web development, backend development, and Python.
 
 I am currently building my skills through projects, study, and hands-on experience.
 
@@ -24,6 +24,7 @@ I am currently building my skills through projects, study, and hands-on experien
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 
 ### 📊 Data and formats
 
@@ -43,6 +44,8 @@ I am currently building my skills through projects, study, and hands-on experien
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 I also use tools such as Notion and Obsidian.
 
@@ -78,7 +81,6 @@ These are some of the technologies I plan to study in the coming years:
 
 - Tailwind CSS
 - TypeScript
-- Astro
 - shadcn/ui
 
 ### React ecosystem
@@ -94,6 +96,31 @@ These are some of the technologies I plan to study in the coming years:
 - Express
 - Docusaurus
 - Electron
+
+---
+
+## 📄 Published article
+
+**[Exploring Motion on an Inclined Plane Through Educational Robotics and Computational Thinking](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)** (in Portuguese)
+
+Co-authored extended abstract, published in the proceedings of the 3rd Brazilian Symposium on Computing in Basic Education (SBC-EB 2026), pp. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+
+---
+
+## 🏅 Achievements
+
+- **OBA** (Brazilian Astronomy and Astronautics Olympiad): silver medals in 2024 and 2025, bronze medal in 2026
+- **OBMEP** (Brazilian Public Schools Mathematics Olympiad): regional bronze medal (Rio de Janeiro) and honorable mention in 2025 and 2026
+- **4th Robot Sumo Championship** (2025): winning team in the controlled category and runner-up in the autonomous category
+
+---
+
+## 🎤 Mini-courses taught
+
+Both at IFF Bom Jesus, with Gabriel Dias:
+
+- **FastAPI**, at the 14th Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
+- **Pandas in practice: using Python for data analysis**, at the 13th Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) and [IFF news story](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez) (in Portuguese)
 
 ---
 
@@ -117,9 +144,8 @@ decisions.
 
 ### 💻 Portfolio
 
-Responsive personal website built with HTML, CSS, and Bootstrap, featuring a
-dark theme, Portuguese and English support, and an overview of my projects and
-technologies.
+Responsive personal website built with HTML, CSS, and Bootstrap, featuring
+Portuguese and English support and an overview of my projects and technologies.
 
 🔗 [View project](https://github.com/davi-furtado/davi-furtado.github.io)
 
