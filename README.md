@@ -137,6 +137,8 @@ Jogo de palavras inspirado no Wordle. O objetivo é descobrir uma palavra
 secreta de cinco letras em até seis tentativas, com indicações visuais para
 letras corretas e posições incorretas. Desenvolvido em Python.
 
+🗣️ Projeto em português
+
 🔗 [Ver projeto](https://github.com/davi-furtado/LETRIMAX)
 
 ### 🃏 Bisca
@@ -145,12 +147,16 @@ Jogo de cartas Bisca para terminal, desenvolvido em Python. Permite jogar
 contra o computador, acompanha a pontuação e inclui modo de depuração com as
 cartas e decisões do adversário.
 
+🗣️ Projeto em português
+
 🔗 [Ver projeto](https://github.com/davi-furtado/bisca)
 
 ### 💻 Portfólio
 
 Site pessoal responsivo desenvolvido com HTML, CSS e Bootstrap, com modo escuro por padrão, suporte a português e inglês e apresentação dos meus projetos e
 tecnologias.
+
+🗣️ Projeto em português e inglês
 
 🔗 [Ver projeto](https://github.com/davi-furtado/davi-furtado.github.io)
 
@@ -160,13 +166,17 @@ Material de um minicurso introdutório de análise e manipulação de dados com
 Python e Pandas. O conteúdo apresenta DataFrames, leitura e escrita de
 planilhas, seleção, limpeza, agrupamento e combinação de dados.
 
+🗣️ Projeto em português
+
 🔗 [Ver projeto](https://github.com/davi-furtado/minicurso-pandas)
 
 ### 📖 Wiki Romântica
 
 Wiki educacional sobre as três gerações do Romantismo em verso no Brasil,
-criada como trabalho escolar com HTML, CSS e Bootstrap. O site está publicado
-no GitHub Pages.
+criada como trabalho escolar com Astro, HTML, CSS e Bootstrap. O site está
+publicado no GitHub Pages.
+
+🗣️ Projeto em português
 
 🔗 [Ver projeto](https://github.com/davi-furtado/wiki-romantica)
 
@@ -177,6 +187,8 @@ no GitHub Pages.
 Biblioteca e ferramenta de linha de comando em Python para gerar árvores de
 diretórios. Oferece filtros, suporte a `.gitignore`, controle de profundidade,
 ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
+
+🗣️ Projeto em inglês
 
 🔗 [Ver projeto](https://github.com/davi-furtado/pyletree)
 
@@ -189,6 +201,8 @@ algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstr�
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
 FastAPI e uma interface web em React/Vite.
 
+🗣️ Projeto em português
+
 🔗 [Ver projeto](https://github.com/davi-furtado/algoritmo-fisico)
 
 ### 🏋️ PDFit
@@ -196,7 +210,9 @@ FastAPI e uma interface web em React/Vite.
 Aplicação web para criação de fichas de treino e avaliações físicas em PDF,
 desenvolvida para personal trainers. Permite montar treinos personalizados,
 registrar medidas e imagens e gerar os documentos diretamente no navegador,
-sem backend.
+sem backend. Feita com Astro, JavaScript, Bootstrap e html2pdf.js.
+
+🗣️ Projeto em português
 
 🔗 [Ver projeto](https://github.com/davi-furtado/PDFit)
 
@@ -207,6 +223,8 @@ sem backend.
 Material prático de introdução a APIs REST, HTTP, JSON e FastAPI, com a
 construção de uma API de tarefas.
 
+🗣️ Projeto em português
+
 🔗 [Ver projeto](https://github.com/davi-furtado/minicurso-fastapi)
 
 ### 📊 Faltômetro
@@ -214,6 +232,8 @@ construção de uma API de tarefas.
 Calculadora web para analisar a frequência escolar a partir da quantidade de
 faltas, aulas dadas e aulas totais, com limite de faltas personalizável e
 resultados adaptados aos dados informados.
+
+🗣️ Projeto em português
 
 🔗 [Ver projeto](https://github.com/davi-furtado/faltometro)
 
@@ -227,6 +247,8 @@ links colados ou importados de arquivo, pastas organizadas, até três downloads
 simultâneos, cookies para conteúdo autenticado e executável único para Windows
 com FFmpeg.
 
+🗣️ Projeto em inglês
+
 🔗 [Ver projeto](https://github.com/davi-furtado/youtube-downloader)
 
 ### 📚 PPR Courses Downloader
@@ -234,6 +256,8 @@ com FFmpeg.
 Ferramenta para baixar, organizar e pesquisar materiais dos cursos do Padre
 Paulo Ricardo, com scraper em Selenium, armazenamento local e busca
 full-text em um banco SQLite.
+
+🗣️ Projeto em inglês
 
 🔗 [Ver projeto](https://github.com/davi-furtado/ppr-courses-downloader)
 
