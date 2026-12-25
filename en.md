@@ -132,6 +132,8 @@ A Wordle-inspired word game. The goal is to discover a secret five-letter
 word in up to six attempts, using visual clues for correct letters and
 incorrect positions. Built with Python.
 
+🗣️ Project in Portuguese
+
 🔗 [View project](https://github.com/davi-furtado/LETRIMAX)
 
 ### 🃏 Bisca
@@ -139,6 +141,8 @@ incorrect positions. Built with Python.
 A terminal-based Bisca card game built with Python. Play against the computer,
 track the score, and enable debug mode to see the opponent's cards and
 decisions.
+
+🗣️ Project in Portuguese
 
 🔗 [View project](https://github.com/davi-furtado/bisca)
 
@@ -148,6 +152,8 @@ Responsive personal website built with HTML, CSS, and Bootstrap, featuring
 dark mode by default, Portuguese and English support, and an overview of my
 projects and technologies.
 
+🗣️ Project in Portuguese and English
+
 🔗 [View project](https://github.com/davi-furtado/davi-furtado.github.io)
 
 ### 📊 Pandas Mini-course
@@ -156,13 +162,17 @@ Introductory course material about data analysis and manipulation with Python
 and Pandas. It covers DataFrames, spreadsheet input and output, selection,
 cleaning, grouping, and combining data.
 
+🗣️ Project in Portuguese
+
 🔗 [View project](https://github.com/davi-furtado/minicurso-pandas)
 
 ### 📖 Romantic Wiki
 
 An educational wiki about the three generations of Brazilian Romantic poetry,
-created as a school project with HTML, CSS, and Bootstrap. The site is
+created as a school project with Astro, HTML, CSS, and Bootstrap. The site is
 published on GitHub Pages.
+
+🗣️ Project in Portuguese
 
 🔗 [View project](https://github.com/davi-furtado/wiki-romantica)
 
@@ -173,6 +183,8 @@ published on GitHub Pages.
 A Python library and command-line tool for generating directory trees. It
 offers filters, `.gitignore` support, depth control, sorting, file and
 directory sizes, JSON output, and a Python API.
+
+🗣️ Project in English
 
 🔗 [View project](https://github.com/davi-furtado/pyletree)
 
@@ -185,6 +197,8 @@ executable algorithms. It recognizes blocks in images, reconstructs the
 pseudocode, converts it to Python, and displays the output. It includes a
 FastAPI backend and a React/Vite web interface.
 
+🗣️ Project in Portuguese
+
 🔗 [View project](https://github.com/davi-furtado/algoritmo-fisico)
 
 ### 🏋️ PDFit
@@ -192,7 +206,9 @@ FastAPI backend and a React/Vite web interface.
 A web application for creating workout plans and physical assessments as PDFs,
 developed for personal trainers. It allows users to build customized workouts,
 record measurements and images, and generate documents directly in the browser
-without a backend.
+without a backend. Built with Astro, JavaScript, Bootstrap, and html2pdf.js.
+
+🗣️ Project in Portuguese
 
 🔗 [View project](https://github.com/davi-furtado/PDFit)
 
@@ -203,6 +219,8 @@ without a backend.
 Hands-on introductory material about REST APIs, HTTP, JSON, and FastAPI,
 building a task API.
 
+🗣️ Project in Portuguese
+
 🔗 [View project](https://github.com/davi-furtado/minicurso-fastapi)
 
 ### 📊 Attendance Calculator
@@ -210,6 +228,8 @@ building a task API.
 A web calculator for analyzing school attendance based on absences, classes
 held, and total classes, with a customizable absence limit and results adapted
 to the provided data.
+
+🗣️ Project in Portuguese
 
 🔗 [View project](https://github.com/davi-furtado/faltometro)
 
@@ -223,6 +243,8 @@ playlists, with pasted or file-imported links, organized folders, up to three
 concurrent downloads, cookie support for authenticated content, and a single
 Windows executable bundling FFmpeg.
 
+🗣️ Project in English
+
 🔗 [View project](https://github.com/davi-furtado/youtube-downloader)
 
 ### 📚 PPR Courses Downloader
@@ -230,6 +252,8 @@ Windows executable bundling FFmpeg.
 Tool for downloading, organizing, and searching Padre Paulo Ricardo course
 materials, with a Selenium scraper, local storage, and full-text search using
 an SQLite database.
+
+🗣️ Project in English
 
 🔗 [View project](https://github.com/davi-furtado/ppr-courses-downloader)
 
