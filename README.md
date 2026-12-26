@@ -1,6 +1,6 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Tenho interesse principalmente em desenvolvimento web, desenvolvimento backend e Python.
+Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Meu foco é desenvolvimento full stack, e também tenho interesse em Python.
 
 Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas. Sou católico.
 
@@ -58,7 +58,7 @@ Além disso, utilizo ferramentas como:
 
 ## 📚 Estudando atualmente
 
-Atualmente estou aprofundando meus conhecimentos em desenvolvimento web.
+Atualmente estou aprofundando meus conhecimentos em desenvolvimento full stack.
 
 ### Front-end
 

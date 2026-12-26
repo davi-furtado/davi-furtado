@@ -1,6 +1,6 @@
 <h1 align="right">👋 Hi, I'm Davi!</h1>
 
-I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I am especially interested in web development, backend development, and Python.
+I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. My focus is full-stack development, and I am also interested in Python.
 
 I am currently building my skills through projects, study, and hands-on experience. I am Catholic.
 
@@ -53,7 +53,7 @@ I also use tools such as Notion and Obsidian.
 
 ## 📚 Currently studying
 
-I am currently deepening my knowledge of web development.
+I am currently deepening my knowledge of full-stack development.
 
 ### Front end
 
