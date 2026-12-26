@@ -104,7 +104,11 @@ Estas são algumas tecnologias que pretendo estudar nos próximos anos:
 
 ---
 
-## 📄 Artigo publicado
+## 📄 Artigos publicados
+
+**[Integração entre Algoritmos Físicos Manipuláveis e Programação Digital por meio de Visão Computacional](https://sol.sbc.org.br/index.php/latinoware/article/view/48559)**
+
+Artigo completo em coautoria, apresentado no Latin.Science e publicado nos Anais do XXIII Congresso Latino-Americano de Software Livre e Tecnologias Abertas (Latinoware 2026), p. 190-196.
 
 **[Explorando o Movimento em Plano Inclinado por Meio da Robótica Educacional e do Pensamento Computacional](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)**
 

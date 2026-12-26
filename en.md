@@ -99,7 +99,11 @@ These are some of the technologies I plan to study in the coming years:
 
 ---
 
-## 📄 Published article
+## 📄 Published articles
+
+**[Integrating Manipulable Physical Algorithms and Digital Programming Through Computer Vision](https://sol.sbc.org.br/index.php/latinoware/article/view/48559)** (in Portuguese)
+
+Co-authored full paper, presented at Latin.Science and published in the proceedings of the 23rd Latin American Congress on Free Software and Open Technologies (Latinoware 2026), pp. 190-196.
 
 **[Exploring Motion on an Inclined Plane Through Educational Robotics and Computational Thinking](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)** (in Portuguese)
 
