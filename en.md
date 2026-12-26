@@ -1,8 +1,8 @@
 <h1 align="right">👋 Hi, I'm Davi!</h1>
 
-I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. My focus is full-stack development, and I am also interested in Python.
+I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I work full stack, mostly with Python and JavaScript.
 
-I am currently building my skills through projects, study, and hands-on experience. I speak English at B2 level. I am Catholic and visually impaired.
+I speak English at B2 level. I am Catholic and visually impaired.
 
 [My portfolio here](https://davi-furtado.github.io)
 
