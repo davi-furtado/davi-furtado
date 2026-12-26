@@ -120,7 +120,7 @@ Resumo expandido em coautoria, publicado nos Anais do III Simpósio Brasileiro d
 
 - **OBA** (Olimpíada Brasileira de Astronomia e Astronáutica): medalha de prata em 2024 e 2025 e de bronze em 2026
 - **OBMEP** (Olimpíada Brasileira de Matemática das Escolas Públicas): medalha de bronze regional (RJ) e menção honrosa em 2025 e 2026
-- **IV Campeonato de Sumô de Robôs** (2025): equipe campeã na modalidade controlada e vice-campeã na autônoma
+- **IV Campeonato de Sumô de Robôs**, na XIII Mostra do Conhecimento do IFF Bom Jesus (2025): campeão na modalidade controlada e vice-campeão na autônoma com a equipe MOTORHEAD, com robô LEGO MINDSTORMS
 
 ---
 

@@ -115,7 +115,7 @@ Co-authored extended abstract, published in the proceedings of the 3rd Brazilian
 
 - **OBA** (Brazilian Astronomy and Astronautics Olympiad): silver medals in 2024 and 2025, bronze medal in 2026
 - **OBMEP** (Brazilian Public Schools Mathematics Olympiad): regional bronze medal (Rio de Janeiro) and honorable mention in 2025 and 2026
-- **4th Robot Sumo Championship** (2025): winning team in the controlled category and runner-up in the autonomous category
+- **4th Robot Sumo Championship**, at the 13th Mostra do Conhecimento, IFF Bom Jesus (2025): winner in the controlled category and runner-up in the autonomous category with team MOTORHEAD, using a LEGO MINDSTORMS robot
 
 ---
 
