@@ -1,8 +1,8 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Meu foco é desenvolvimento full stack, e também tenho interesse em Python.
+Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Sou full stack e programo principalmente em Python e JavaScript.
 
-Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas. Tenho inglês nível B2. Sou católico e deficiente visual.
+Tenho inglês nível B2. Sou católico e deficiente visual.
 
 [Meu portifólio aqui](https://davi-furtado.github.io)
 
