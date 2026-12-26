@@ -107,7 +107,7 @@ Co-authored full paper, presented at Latin.Science and published in the proceedi
 
 **[Exploring Motion on an Inclined Plane Through Educational Robotics and Computational Thinking](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)** (in Portuguese)
 
-Co-authored extended abstract, published in the proceedings of the 3rd Brazilian Symposium on Computing in Basic Education (SBC-EB 2026), pp. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+Extended abstract co-authored with Computer Engineering students who hold scholarships in the Mentobótica project, published in the proceedings of the 3rd Brazilian Symposium on Computing in Basic Education (SBC-EB 2026), pp. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
 
 ---
 
@@ -115,6 +115,7 @@ Co-authored extended abstract, published in the proceedings of the 3rd Brazilian
 
 - **OBA** (Brazilian Astronomy and Astronautics Olympiad): silver medals in 2024 and 2025, bronze medal in 2026
 - **OBMEP** (Brazilian Public Schools Mathematics Olympiad): regional bronze medal (Rio de Janeiro) and honorable mention in 2025 and 2026
+- **Mentobótica**: student in the IFF Bom Jesus project that combines LEGO robotics, physics, and programming and runs the robot sumo championships ([IFF news story](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/mentobotica-encerra-atividades-de-2026-com-campeonato-de-robos), in Portuguese)
 - **4th Robot Sumo Championship**, at the 13th Mostra do Conhecimento, IFF Bom Jesus (2025): winner in the controlled category and runner-up in the autonomous category with team MOTORHEAD, using a LEGO MINDSTORMS robot
 
 ---

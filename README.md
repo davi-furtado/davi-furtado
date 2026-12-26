@@ -112,7 +112,7 @@ Artigo completo em coautoria, apresentado no Latin.Science e publicado nos Anais
 
 **[Explorando o Movimento em Plano Inclinado por Meio da Robótica Educacional e do Pensamento Computacional](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)**
 
-Resumo expandido em coautoria, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+Resumo expandido em coautoria com bolsistas do projeto Mentobótica, estudantes de Engenharia de Computação, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
 
 ---
 
@@ -120,6 +120,7 @@ Resumo expandido em coautoria, publicado nos Anais do III Simpósio Brasileiro d
 
 - **OBA** (Olimpíada Brasileira de Astronomia e Astronáutica): medalha de prata em 2024 e 2025 e de bronze em 2026
 - **OBMEP** (Olimpíada Brasileira de Matemática das Escolas Públicas): medalha de bronze regional (RJ) e menção honrosa em 2025 e 2026
+- **Mentobótica**: aluno do projeto do IFF Bom Jesus que une robótica com LEGO, física e programação e promove os campeonatos de sumô de robôs ([notícia do IFF](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/mentobotica-encerra-atividades-de-2026-com-campeonato-de-robos))
 - **IV Campeonato de Sumô de Robôs**, na XIII Mostra do Conhecimento do IFF Bom Jesus (2025): campeão na modalidade controlada e vice-campeão na autônoma com a equipe MOTORHEAD, com robô LEGO MINDSTORMS
 
 ---
