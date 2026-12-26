@@ -4,7 +4,7 @@ Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino
 
 Tenho inglês nível B2. Sou católico e deficiente visual.
 
-[Meu portifólio aqui](https://davi-furtado.github.io)
+[Meu portfólio aqui](https://davi-furtado.github.io)
 
 [English version here](en.md)
 
@@ -158,8 +158,8 @@ cartas e decisões do adversário.
 
 ### 💻 Portfólio
 
-Site pessoal responsivo desenvolvido com HTML, CSS e Bootstrap, com modo escuro por padrão, suporte a português e inglês e apresentação dos meus projetos e
-tecnologias.
+Site pessoal responsivo desenvolvido com HTML, CSS e JavaScript, com modo escuro por padrão, suporte a português e inglês e apresentação dos meus projetos e
+tecnologias. O robô em 3D usa three.js.
 
 🗣️ Projeto em português e inglês
 
@@ -178,8 +178,8 @@ planilhas, seleção, limpeza, agrupamento e combinação de dados.
 ### 📖 Wiki Romântica
 
 Wiki educacional sobre as três gerações do Romantismo em verso no Brasil,
-criada como trabalho escolar com Astro, HTML, CSS e Bootstrap. O site está
-publicado no GitHub Pages.
+criada como trabalho escolar em trio, com Astro, HTML, CSS e Bootstrap. O site
+está publicado no GitHub Pages.
 
 🗣️ Projeto em português
 
@@ -187,11 +187,12 @@ publicado no GitHub Pages.
 
 🌐 [Acessar site](https://davi-furtado.github.io/wiki-romantica/)
 
-### 🌳 Pyletree
+### 🌳 PyleTree
 
 Biblioteca e ferramenta de linha de comando em Python para gerar árvores de
 diretórios. Oferece filtros, suporte a `.gitignore`, controle de profundidade,
 ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
+Partiu do RP Tree, de Leodanis Pozo Ramos.
 
 🗣️ Projeto em inglês
 

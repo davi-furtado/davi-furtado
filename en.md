@@ -153,9 +153,9 @@ decisions.
 
 ### 💻 Portfolio
 
-Responsive personal website built with HTML, CSS, and Bootstrap, featuring
+Responsive personal website built with HTML, CSS, and JavaScript, featuring
 dark mode by default, Portuguese and English support, and an overview of my
-projects and technologies.
+projects and technologies. The 3D robot uses three.js.
 
 🗣️ Project in Portuguese and English
 
@@ -174,8 +174,8 @@ cleaning, grouping, and combining data.
 ### 📖 Romantic Wiki
 
 An educational wiki about the three generations of Brazilian Romantic poetry,
-created as a school project with Astro, HTML, CSS, and Bootstrap. The site is
-published on GitHub Pages.
+created as a school project by a team of three, with Astro, HTML, CSS, and
+Bootstrap. The site is published on GitHub Pages.
 
 🗣️ Project in Portuguese
 
@@ -183,11 +183,12 @@ published on GitHub Pages.
 
 🌐 [Visit site](https://davi-furtado.github.io/wiki-romantica/)
 
-### 🌳 Pyletree
+### 🌳 PyleTree
 
 A Python library and command-line tool for generating directory trees. It
 offers filters, `.gitignore` support, depth control, sorting, file and
-directory sizes, JSON output, and a Python API.
+directory sizes, JSON output, and a Python API. It started from RP Tree, by
+Leodanis Pozo Ramos.
 
 🗣️ Project in English
 
