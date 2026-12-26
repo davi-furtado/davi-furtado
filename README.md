@@ -1,8 +1,8 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **2º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Tenho interesse principalmente em desenvolvimento web, desenvolvimento backend e Python.
+Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Meu foco é desenvolvimento full stack, e também tenho interesse em Python.
 
-Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas.
+Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas. Tenho inglês nível B2. Sou católico e deficiente visual.
 
 [Meu portifólio aqui](https://davi-furtado.github.io)
 
@@ -58,7 +58,7 @@ Além disso, utilizo ferramentas como:
 
 ## 📚 Estudando atualmente
 
-Atualmente estou aprofundando meus conhecimentos em desenvolvimento web.
+Atualmente estou aprofundando meus conhecimentos em desenvolvimento full stack.
 
 ### Front-end
 
@@ -104,11 +104,15 @@ Estas são algumas tecnologias que pretendo estudar nos próximos anos:
 
 ---
 
-## 📄 Artigo publicado
+## 📄 Artigos publicados
+
+**[Integração entre Algoritmos Físicos Manipuláveis e Programação Digital por meio de Visão Computacional](https://sol.sbc.org.br/index.php/latinoware/article/view/48559)**
+
+Artigo completo em coautoria, apresentado no Latin.Science e publicado nos Anais do XXIII Congresso Latino-Americano de Software Livre e Tecnologias Abertas (Latinoware 2026), p. 190-196.
 
 **[Explorando o Movimento em Plano Inclinado por Meio da Robótica Educacional e do Pensamento Computacional](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)**
 
-Resumo expandido em coautoria, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+Resumo expandido em coautoria com bolsistas do projeto Mentobótica, estudantes de Engenharia de Computação, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
 
 ---
 
@@ -116,13 +120,14 @@ Resumo expandido em coautoria, publicado nos Anais do III Simpósio Brasileiro d
 
 - **OBA** (Olimpíada Brasileira de Astronomia e Astronáutica): medalha de prata em 2024 e 2025 e de bronze em 2026
 - **OBMEP** (Olimpíada Brasileira de Matemática das Escolas Públicas): medalha de bronze regional (RJ) e menção honrosa em 2025 e 2026
-- **IV Campeonato de Sumô de Robôs** (2025): equipe campeã na modalidade controlada e vice-campeã na autônoma
+- **Mentobótica**: aluno do projeto do IFF Bom Jesus que une robótica com LEGO, física e programação e promove os campeonatos de sumô de robôs ([notícia do IFF](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/mentobotica-encerra-atividades-de-2026-com-campeonato-de-robos))
+- **IV Campeonato de Sumô de Robôs**, na XIII Mostra do Conhecimento do IFF Bom Jesus (2025): campeão na modalidade controlada e vice-campeão na autônoma com a equipe MOTORHEAD, com robô LEGO MINDSTORMS
 
 ---
 
 ## 🎤 Minicursos ministrados
 
-Ambos no IFF Bom Jesus, com Gabriel Dias:
+Ambos no IFF Bom Jesus, com Gabriel de Almeida Dias:
 
 - **FastAPI**, na XIV Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
 - **Pandas na prática: usando Python para análise de dados**, na XIII Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) e [notícia do IFF](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez)
@@ -194,12 +199,16 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 
 📚 [Ver documentação](https://davi-furtado.github.io/pyletree/)
 
+📦 [Ver no PyPI](https://pypi.org/project/pyletree/)
+
 ### ⚛️ Algoritmo Físico
 
 Projeto educacional que transforma blocos físicos com marcadores ArUco em
 algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstrói
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
 FastAPI e uma interface web em React/Vite.
+
+Apresentado em 2026 na XIV Mostra do Conhecimento do IFF Bom Jesus, na XVIII Mostra de Extensão UENF UFF IFF e X UFRRJ e no 10º CONINF, no IFF Itaperuna.
 
 🗣️ Projeto em português
 
