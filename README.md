@@ -127,7 +127,7 @@ Resumo expandido em coautoria com bolsistas do projeto Mentobótica, estudantes 
 
 ## 🎤 Minicursos ministrados
 
-Ambos no IFF Bom Jesus, com Gabriel Dias:
+Ambos no IFF Bom Jesus, com Gabriel de Almeida Dias:
 
 - **FastAPI**, na XIV Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
 - **Pandas na prática: usando Python para análise de dados**, na XIII Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) e [notícia do IFF](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez)
@@ -198,6 +198,8 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 🔗 [Ver projeto](https://github.com/davi-furtado/pyletree)
 
 📚 [Ver documentação](https://davi-furtado.github.io/pyletree/)
+
+📦 [Ver no PyPI](https://pypi.org/project/pyletree/)
 
 ### ⚛️ Algoritmo Físico
 

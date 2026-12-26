@@ -122,7 +122,7 @@ Extended abstract co-authored with Computer Engineering students who hold schola
 
 ## 🎤 Mini-courses taught
 
-Both at IFF Bom Jesus, with Gabriel Dias:
+Both at IFF Bom Jesus, with Gabriel de Almeida Dias:
 
 - **FastAPI**, at the 14th Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
 - **Pandas in practice: using Python for data analysis**, at the 13th Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) and [IFF news story](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez) (in Portuguese)
@@ -194,6 +194,8 @@ directory sizes, JSON output, and a Python API.
 🔗 [View project](https://github.com/davi-furtado/pyletree)
 
 📚 [View documentation](https://davi-furtado.github.io/pyletree/)
+
+📦 [View on PyPI](https://pypi.org/project/pyletree/)
 
 ### ⚛️ Physical Algorithm
 
