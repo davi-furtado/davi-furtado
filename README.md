@@ -1,8 +1,8 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **2º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Tenho interesse principalmente em desenvolvimento web, desenvolvimento backend e Python.
+Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Tenho interesse principalmente em desenvolvimento web, desenvolvimento backend e Python.
 
-Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas.
+Atualmente estou desenvolvendo meus conhecimentos através de projetos, estudos e experiências práticas. Sou católico.
 
 [Meu portifólio aqui](https://davi-furtado.github.io)
 
@@ -204,6 +204,8 @@ Projeto educacional que transforma blocos físicos com marcadores ArUco em
 algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstrói
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
 FastAPI e uma interface web em React/Vite.
+
+Apresentado em 2026 na XIV Mostra do Conhecimento do IFF Bom Jesus, na XVIII Mostra de Extensão UENF UFF IFF e X UFRRJ e no 10º CONINF, no IFF Itaperuna.
 
 🗣️ Projeto em português
 

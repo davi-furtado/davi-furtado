@@ -1,8 +1,8 @@
 <h1 align="right">👋 Hi, I'm Davi!</h1>
 
-I am a **second-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I am especially interested in web development, backend development, and Python.
+I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I am especially interested in web development, backend development, and Python.
 
-I am currently building my skills through projects, study, and hands-on experience.
+I am currently building my skills through projects, study, and hands-on experience. I am Catholic.
 
 [My portfolio here](https://davi-furtado.github.io)
 
@@ -200,6 +200,8 @@ An educational project that turns physical blocks with ArUco markers into
 executable algorithms. It recognizes blocks in images, reconstructs the
 pseudocode, converts it to Python, and displays the output. It includes a
 FastAPI backend and a React/Vite web interface.
+
+Presented in 2026 at the 14th Mostra do Conhecimento (IFF Bom Jesus), the 18th UENF UFF IFF and 10th UFRRJ Extension Showcase, and the 10th CONINF (IFF Itaperuna).
 
 🗣️ Project in Portuguese
 
