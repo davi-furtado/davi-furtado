@@ -36,9 +36,7 @@ I speak English at B2 level. I am Catholic and visually impaired.
 
 ### Databases
 
-- MySQL
-- PostgreSQL
-- SQLite
+- SQL, having worked with MySQL (MariaDB), PostgreSQL, and SQLite
 
 ### 🛠️ Tools
 
