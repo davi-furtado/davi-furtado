@@ -38,9 +38,7 @@ Tenho inglês nível B2. Sou católico e deficiente visual.
 
 ### Bancos de dados
 
-- MySQL
-- PostgreSQL
-- SQLite
+- SQL, com contato com MySQL (MariaDB), PostgreSQL e SQLite
 
 ### 🛠️ Ferramentas
 
