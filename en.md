@@ -261,7 +261,10 @@ Windows executable bundling FFmpeg.
 
 Tool for downloading, organizing, and searching Padre Paulo Ricardo course
 materials, with a Selenium scraper, local storage, and full-text search using
-an SQLite database.
+an SQLite database. It started from a
+[project by Vitor Azevedo Padovani](https://github.com/Vitor-Padovani/ppr-courses-downloader);
+I added the graphical interface, PDF downloads, Markdown texts, and an index for
+each course.
 
 🗣️ Project in English
 

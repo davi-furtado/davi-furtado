@@ -265,7 +265,10 @@ com FFmpeg.
 
 Ferramenta para baixar, organizar e pesquisar materiais dos cursos do Padre
 Paulo Ricardo, com scraper em Selenium, armazenamento local e busca
-full-text em um banco SQLite.
+full-text em um banco SQLite. Partiu do
+[projeto de Vitor Azevedo Padovani](https://github.com/Vitor-Padovani/ppr-courses-downloader);
+acrescentei a interface gráfica, o download dos PDFs, os textos em Markdown e o
+índice de cada curso.
 
 🗣️ Projeto em inglês
 
