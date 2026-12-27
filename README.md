@@ -108,11 +108,11 @@ Estas são algumas tecnologias que pretendo estudar nos próximos anos:
 
 **[Integração entre Algoritmos Físicos Manipuláveis e Programação Digital por meio de Visão Computacional](https://sol.sbc.org.br/index.php/latinoware/article/view/48559)**
 
-Artigo completo em coautoria, apresentado no Latin.Science e publicado nos Anais do XXIII Congresso Latino-Americano de Software Livre e Tecnologias Abertas (Latinoware 2026), p. 190-196.
+Artigo completo em coautoria com dois bolsistas e os professores orientadores, apresentado no Latin.Science e publicado nos Anais do XXIII Congresso Latino-Americano de Software Livre e Tecnologias Abertas (Latinoware 2026), p. 190-196.
 
 **[Explorando o Movimento em Plano Inclinado por Meio da Robótica Educacional e do Pensamento Computacional](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)**
 
-Resumo expandido em coautoria com bolsistas do projeto Mentobótica, estudantes de Engenharia de Computação, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+Resumo expandido em coautoria com bolsistas do projeto Mentobótica, estudantes de Engenharia de Computação, e os professores orientadores, publicado nos Anais do III Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2026), p. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
 
 ---
 

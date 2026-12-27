@@ -103,11 +103,11 @@ These are some of the technologies I plan to study in the coming years:
 
 **[Integrating Manipulable Physical Algorithms and Digital Programming Through Computer Vision](https://sol.sbc.org.br/index.php/latinoware/article/view/48559)** (in Portuguese)
 
-Co-authored full paper, presented at Latin.Science and published in the proceedings of the 23rd Latin American Congress on Free Software and Open Technologies (Latinoware 2026), pp. 190-196.
+Full paper co-authored with two scholarship students and our faculty advisors, presented at Latin.Science and published in the proceedings of the 23rd Latin American Congress on Free Software and Open Technologies (Latinoware 2026), pp. 190-196.
 
 **[Exploring Motion on an Inclined Plane Through Educational Robotics and Computational Thinking](https://sol.sbc.org.br/index.php/sbceb/article/view/44403)** (in Portuguese)
 
-Extended abstract co-authored with Computer Engineering students who hold scholarships in the Mentobótica project, published in the proceedings of the 3rd Brazilian Symposium on Computing in Basic Education (SBC-EB 2026), pp. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
+Extended abstract co-authored with Computer Engineering students who hold scholarships in the Mentobótica project and the faculty advisors, published in the proceedings of the 3rd Brazilian Symposium on Computing in Basic Education (SBC-EB 2026), pp. 141-146. DOI: [10.5753/sbceb.2026.19529](https://doi.org/10.5753/sbceb.2026.19529)
 
 ---
 
