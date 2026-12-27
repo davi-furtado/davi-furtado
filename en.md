@@ -1,6 +1,6 @@
 <h1 align="right">👋 Hi, I'm Davi!</h1>
 
-I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I work full stack, mostly with Python and JavaScript. I enjoy vibe coding and looking into new skills and tools.
+I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I work full stack, mostly with Python and JavaScript. I enjoy vibe coding and looking into new skills and tools. I can build whatever is needed with the technologies below, even the ones I have not fully mastered yet, and with others you suggest.
 
 I speak English at B2 level. I am Catholic and visually impaired.
 
@@ -36,7 +36,7 @@ I speak English at B2 level. I am Catholic and visually impaired.
 
 ### Databases
 
-- SQL, having worked with MySQL (MariaDB), PostgreSQL, and SQLite
+- SQL, learned in my technical course, having worked with MySQL (MariaDB), PostgreSQL, and SQLite
 
 ### 🛠️ Tools
 
@@ -52,7 +52,7 @@ I also use tools such as Notion and Obsidian.
 
 ## 📚 Currently studying
 
-I am currently deepening my knowledge of full-stack development. I like to learn technologies as my projects call for them.
+I am getting better at React, FastAPI, automated tests and GitHub Actions. I like to learn technologies as my projects call for them.
 
 ### Front end
 
@@ -180,7 +180,7 @@ executable algorithms. It recognizes blocks in images, reconstructs the
 pseudocode, converts it to Python, and displays the output. It includes a
 FastAPI backend and a React/Vite web interface.
 
-CNPq (Brazilian research council) scholarship, September 2025 to August 2026. I am the main author of the code.
+CNPq (Brazilian research council) scholarship, September 2025 to August 2026. I am the main author of the code. The hardest part was reading the blocks: I came up with the idea of using ArUco markers, which made reading easier and removed the need for AI. Carlos Eduardo de Oliveira Barbosa designed the blocks and the problems, and Gabriel de Almeida Dias helped with the problems, the presentations and the tests.
 
 Presented in 2026 at the 14th Mostra do Conhecimento (IFF Bom Jesus), the 18th UENF UFF IFF and 10th UFRRJ Extension Showcase, and the 10th CONINF (IFF Itaperuna).
 

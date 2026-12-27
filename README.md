@@ -1,6 +1,6 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Sou full stack e programo principalmente em Python e JavaScript. Gosto de vibe coding e de pesquisar skills e ferramentas novas.
+Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Sou full stack e programo principalmente em Python e JavaScript. Gosto de vibe coding e de pesquisar skills e ferramentas novas. Consigo construir o que for preciso com as tecnologias abaixo, mesmo nas que ainda não domino por completo, e com outras que me propuserem.
 
 Tenho inglês nível B2. Sou católico e deficiente visual.
 
@@ -38,7 +38,7 @@ Tenho inglês nível B2. Sou católico e deficiente visual.
 
 ### Bancos de dados
 
-- SQL, com contato com MySQL (MariaDB), PostgreSQL e SQLite
+- SQL, aprendido no curso técnico, com contato com MySQL (MariaDB), PostgreSQL e SQLite
 
 ### 🛠️ Ferramentas
 
@@ -57,7 +57,7 @@ Além disso, utilizo ferramentas como:
 
 ## 📚 Estudando atualmente
 
-Atualmente estou aprofundando meus conhecimentos em desenvolvimento full stack. Gosto de aprender tecnologias conforme os projetos pedem.
+Estou melhorando em React, FastAPI, testes automatizados e GitHub Actions. Gosto de aprender tecnologias conforme os projetos pedem.
 
 ### Front-end
 
@@ -184,7 +184,7 @@ algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstr�
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
 FastAPI e uma interface web em React/Vite.
 
-Bolsa do CNPq, de setembro de 2025 a agosto de 2026. Sou o autor principal do código.
+Bolsa do CNPq, de setembro de 2025 a agosto de 2026. Sou o autor principal do código. A maior dificuldade era ler os blocos: dei a ideia de usar marcadores ArUco, que facilitaram a leitura e dispensaram a IA. Carlos Eduardo de Oliveira Barbosa fez o design dos blocos e dos problemas, e Gabriel de Almeida Dias ajudou com os problemas, as apresentações e os testes.
 
 Apresentado em 2026 na XIV Mostra do Conhecimento do IFF Bom Jesus, na XVIII Mostra de Extensão UENF UFF IFF e X UFRRJ e no 10º CONINF, no IFF Itaperuna.
 
