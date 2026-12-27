@@ -235,7 +235,7 @@ Windows executable bundling FFmpeg.
 
 🔗 [View project](https://github.com/davi-furtado/youtube-downloader)
 
-### 📚 PPR Courses Downloader
+### 📚 Baixador de Cursos PPR
 
 Tool for downloading, organizing, and searching Padre Paulo Ricardo course
 materials, with a Selenium scraper, local storage, and full-text search using
@@ -244,9 +244,9 @@ an SQLite database. It is a fork of
 I added the graphical interface, PDF downloads, Markdown texts, and an index for
 each course.
 
-🗣️ Project in English
+🗣️ Project in Portuguese
 
-🔗 [View project](https://github.com/davi-furtado/ppr-courses-downloader)
+🔗 [View project](https://github.com/davi-furtado/baixador-cursos-ppr)
 
 ---
 
