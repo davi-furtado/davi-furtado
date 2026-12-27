@@ -27,6 +27,7 @@ Tenho inglês nível B2. Sou católico e deficiente visual.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
 
 ### 📊 Dados e formatos
 
@@ -58,7 +59,7 @@ Além disso, utilizo ferramentas como:
 
 ## 📚 Estudando atualmente
 
-Atualmente estou aprofundando meus conhecimentos em desenvolvimento full stack.
+Atualmente estou aprofundando meus conhecimentos em desenvolvimento full stack. Gosto de aprender tecnologias conforme os projetos pedem.
 
 ### Front-end
 
@@ -67,40 +68,16 @@ Atualmente estou aprofundando meus conhecimentos em desenvolvimento full stack.
 - JavaScript
 - Bootstrap
 - React
-- Jekyll
+- Tailwind CSS
+- TypeScript
+- shadcn/ui
+- React Native
 
 ### Back-end
 
 - Python
 - FastAPI
-- SQLAlchemy
 - APIs REST
-
----
-
-## 🎯 Quero aprender futuramente
-
-Estas são algumas tecnologias que pretendo estudar nos próximos anos:
-
-### Front-end e estilos
-
-- Tailwind CSS
-- TypeScript
-- shadcn/ui
-
-### Ecossistema React
-
-- React Router
-- Next.js
-- React Bootstrap
-- React Native
-- React Navigation
-
-### Plataformas e aplicações
-
-- Express
-- Docusaurus
-- Electron
 
 ---
 
@@ -207,7 +184,8 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 Projeto educacional que transforma blocos físicos com marcadores ArUco em
 algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstrói
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
-FastAPI e uma interface web em React/Vite.
+FastAPI e uma interface web em React/Vite. Projeto em equipe no IFF; sou o autor
+do código.
 
 Apresentado em 2026 na XIV Mostra do Conhecimento do IFF Bom Jesus, na XVIII Mostra de Extensão UENF UFF IFF e X UFRRJ e no 10º CONINF, no IFF Itaperuna.
 
