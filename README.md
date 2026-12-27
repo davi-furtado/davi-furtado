@@ -192,7 +192,7 @@ está publicado no GitHub Pages.
 Biblioteca e ferramenta de linha de comando em Python para gerar árvores de
 diretórios. Oferece filtros, suporte a `.gitignore`, controle de profundidade,
 ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
-Partiu do RP Tree, de Leodanis Pozo Ramos.
+É um fork do RP Tree, de Leodanis Pozo Ramos.
 
 🗣️ Projeto em inglês
 
@@ -265,7 +265,7 @@ com FFmpeg.
 
 Ferramenta para baixar, organizar e pesquisar materiais dos cursos do Padre
 Paulo Ricardo, com scraper em Selenium, armazenamento local e busca
-full-text em um banco SQLite. Partiu do
+full-text em um banco SQLite. É um fork do
 [projeto de Vitor Azevedo Padovani](https://github.com/Vitor-Padovani/ppr-courses-downloader);
 acrescentei a interface gráfica, o download dos PDFs, os textos em Markdown e o
 índice de cada curso.

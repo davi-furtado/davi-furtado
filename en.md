@@ -187,7 +187,7 @@ Bootstrap. The site is published on GitHub Pages.
 
 A Python library and command-line tool for generating directory trees. It
 offers filters, `.gitignore` support, depth control, sorting, file and
-directory sizes, JSON output, and a Python API. It started from RP Tree, by
+directory sizes, JSON output, and a Python API. It is a fork of RP Tree, by
 Leodanis Pozo Ramos.
 
 🗣️ Project in English
@@ -261,8 +261,8 @@ Windows executable bundling FFmpeg.
 
 Tool for downloading, organizing, and searching Padre Paulo Ricardo course
 materials, with a Selenium scraper, local storage, and full-text search using
-an SQLite database. It started from a
-[project by Vitor Azevedo Padovani](https://github.com/Vitor-Padovani/ppr-courses-downloader);
+an SQLite database. It is a fork of
+[Vitor Azevedo Padovani's project](https://github.com/Vitor-Padovani/ppr-courses-downloader);
 I added the graphical interface, PDF downloads, Markdown texts, and an index for
 each course.
 
