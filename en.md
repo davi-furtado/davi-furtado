@@ -4,7 +4,7 @@ I am a **third-year student in a technical high school program in Information Te
 
 I speak English at B2 level. I am Catholic and visually impaired.
 
-[My portfolio here](https://davi-furtado.github.io)
+[My portfolio here](https://davi-furtado.github.io/?lang=en)
 
 ## 🚀 Technologies and tools
 
