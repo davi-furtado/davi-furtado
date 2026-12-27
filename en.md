@@ -1,6 +1,6 @@
 <h1 align="right">👋 Hi, I'm Davi!</h1>
 
-I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I work full stack, mostly with Python and JavaScript.
+I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I work full stack, mostly with Python and JavaScript. I enjoy vibe coding and looking into new skills and tools.
 
 I speak English at B2 level. I am Catholic and visually impaired.
 
