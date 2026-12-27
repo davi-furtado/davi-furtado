@@ -239,7 +239,7 @@ com FFmpeg.
 
 🔗 [Ver projeto](https://github.com/davi-furtado/youtube-downloader)
 
-### 📚 PPR Courses Downloader
+### 📚 Baixador de Cursos PPR
 
 Ferramenta para baixar, organizar e pesquisar materiais dos cursos do Padre
 Paulo Ricardo, com scraper em Selenium, armazenamento local e busca
@@ -248,9 +248,9 @@ full-text em um banco SQLite. É um fork do
 acrescentei a interface gráfica, o download dos PDFs, os textos em Markdown e o
 índice de cada curso.
 
-🗣️ Projeto em inglês
+🗣️ Projeto em português
 
-🔗 [Ver projeto](https://github.com/davi-furtado/ppr-courses-downloader)
+🔗 [Ver projeto](https://github.com/davi-furtado/baixador-cursos-ppr)
 
 ---
 
