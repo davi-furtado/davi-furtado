@@ -1,6 +1,6 @@
 <h1 align="right">👋 Olá, eu sou o Davi!</h1>
 
-Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Sou full stack e programo principalmente em Python e JavaScript.
+Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Sou full stack e programo principalmente em Python e JavaScript. Gosto de vibe coding e de pesquisar skills e ferramentas novas.
 
 Tenho inglês nível B2. Sou católico e deficiente visual.
 
