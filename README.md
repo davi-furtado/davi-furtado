@@ -182,7 +182,8 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 Projeto educacional que transforma blocos físicos com marcadores ArUco em
 algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstrói
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
-FastAPI e uma interface web em React/Vite.
+FastAPI e uma interface web em React/Vite. Uma versão antiga da interface era em
+React Native, e trocamos pelo React por ser mais fácil de rodar.
 
 Bolsa do CNPq, de setembro de 2025 a agosto de 2026. Sou o autor principal do código. A maior dificuldade era ler os blocos: dei a ideia de usar marcadores ArUco, que facilitaram a leitura e dispensaram a IA. Carlos Eduardo de Oliveira Barbosa fez o design dos blocos e dos problemas, e Gabriel de Almeida Dias ajudou com os problemas, as apresentações e os testes.
 
