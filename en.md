@@ -25,6 +25,7 @@ I speak English at B2 level. I am Catholic and visually impaired.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
 
 ### 📊 Data and formats
 
@@ -53,7 +54,7 @@ I also use tools such as Notion and Obsidian.
 
 ## 📚 Currently studying
 
-I am currently deepening my knowledge of full-stack development.
+I am currently deepening my knowledge of full-stack development. I like to learn technologies as my projects call for them.
 
 ### Front end
 
@@ -62,40 +63,16 @@ I am currently deepening my knowledge of full-stack development.
 - JavaScript
 - Bootstrap
 - React
-- Jekyll
+- Tailwind CSS
+- TypeScript
+- shadcn/ui
+- React Native
 
 ### Back end
 
 - Python
 - FastAPI
-- SQLAlchemy
 - REST APIs
-
----
-
-## 🎯 Future learning goals
-
-These are some of the technologies I plan to study in the coming years:
-
-### Front end and styling
-
-- Tailwind CSS
-- TypeScript
-- shadcn/ui
-
-### React ecosystem
-
-- React Router
-- Next.js
-- React Bootstrap
-- React Native
-- React Navigation
-
-### Platforms and applications
-
-- Express
-- Docusaurus
-- Electron
 
 ---
 
@@ -203,7 +180,8 @@ Leodanis Pozo Ramos.
 An educational project that turns physical blocks with ArUco markers into
 executable algorithms. It recognizes blocks in images, reconstructs the
 pseudocode, converts it to Python, and displays the output. It includes a
-FastAPI backend and a React/Vite web interface.
+FastAPI backend and a React/Vite web interface. Team project at IFF; I am the
+author of the code.
 
 Presented in 2026 at the 14th Mostra do Conhecimento (IFF Bom Jesus), the 18th UENF UFF IFF and 10th UFRRJ Extension Showcase, and the 10th CONINF (IFF Itaperuna).
 
