@@ -184,8 +184,9 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 Projeto educacional que transforma blocos físicos com marcadores ArUco em
 algoritmos executáveis. A aplicação reconhece os blocos em imagens, reconstrói
 o pseudocódigo, converte-o para Python e exibe a saída. Inclui uma API em
-FastAPI e uma interface web em React/Vite. Projeto em equipe no IFF; sou o autor
-do código.
+FastAPI e uma interface web em React/Vite.
+
+Bolsa do CNPq, de setembro de 2025 a agosto de 2026. Sou o autor principal do código.
 
 Apresentado em 2026 na XIV Mostra do Conhecimento do IFF Bom Jesus, na XVIII Mostra de Extensão UENF UFF IFF e X UFRRJ e no 10º CONINF, no IFF Itaperuna.
 
