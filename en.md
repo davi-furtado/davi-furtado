@@ -178,7 +178,8 @@ Leodanis Pozo Ramos.
 An educational project that turns physical blocks with ArUco markers into
 executable algorithms. It recognizes blocks in images, reconstructs the
 pseudocode, converts it to Python, and displays the output. It includes a
-FastAPI backend and a React/Vite web interface.
+FastAPI backend and a React/Vite web interface. An earlier version of the
+interface used React Native, and we switched because React is easier to run.
 
 CNPq (Brazilian research council) scholarship, September 2025 to August 2026. I am the main author of the code. The hardest part was reading the blocks: I came up with the idea of using ArUco markers, which made reading easier and removed the need for AI. Carlos Eduardo de Oliveira Barbosa designed the blocks and the problems, and Gabriel de Almeida Dias helped with the problems, the presentations and the tests.
 
