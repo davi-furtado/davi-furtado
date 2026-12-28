@@ -38,7 +38,7 @@ Tenho inglês nível B2. Sou católico e deficiente visual.
 
 ### Bancos de dados
 
-- SQL, aprendido no curso técnico, com contato com MySQL (MariaDB), PostgreSQL e SQLite
+- SQL, aprendido no curso técnico, com contato com MySQL (MariaDB), PostgreSQL e SQLite. Usei MySQL no [Sanduba](https://github.com/davi-furtado/sanduba), trabalho em dupla com Arthur Figueiredo Mozella
 
 ### 🛠️ Ferramentas
 
@@ -161,6 +161,19 @@ está publicado no GitHub Pages.
 🔗 [Ver projeto](https://github.com/davi-furtado/wiki-romantica)
 
 🌐 [Acessar site](https://davi-furtado.github.io/wiki-romantica/)
+
+### 🖥️ Sala Temática
+
+Site da sala temática de informática do IFF Bom Jesus, com sete atividades
+interativas, como ver o próprio nome em binário, comparar algoritmos de
+ordenação e um quiz no fim. Feito com Astro, HTML, CSS e JavaScript, com o
+professor Everaldo Júnior, para a XIV Mostra do Conhecimento (2026).
+
+🗣️ Projeto em português
+
+🔗 [Ver projeto](https://github.com/davi-furtado/sala-tematica)
+
+🌐 [Acessar site](https://davi-furtado.github.io/sala-tematica/)
 
 ### 🌳 PyleTree
 

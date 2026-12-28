@@ -36,7 +36,7 @@ I speak English at B2 level. I am Catholic and visually impaired.
 
 ### Databases
 
-- SQL, learned in my technical course, having worked with MySQL (MariaDB), PostgreSQL, and SQLite
+- SQL, learned in my technical course, having worked with MySQL (MariaDB), PostgreSQL, and SQLite. I used MySQL in [Sanduba](https://github.com/davi-furtado/sanduba), a school project made with Arthur Figueiredo Mozella
 
 ### 🛠️ Tools
 
@@ -157,6 +157,19 @@ Bootstrap. The site is published on GitHub Pages.
 🔗 [View project](https://github.com/davi-furtado/wiki-romantica)
 
 🌐 [Visit site](https://davi-furtado.github.io/wiki-romantica/)
+
+### 🖥️ Sala Temática
+
+Website for the computing theme room at IFF Bom Jesus, with seven interactive
+activities, such as seeing your name in binary, comparing sorting algorithms,
+and a quiz at the end. Built with Astro, HTML, CSS, and JavaScript, together
+with teacher Everaldo Júnior, for the 14th Mostra do Conhecimento (2026).
+
+🗣️ Project in Portuguese
+
+🔗 [View project](https://github.com/davi-furtado/sala-tematica)
+
+🌐 [Visit site](https://davi-furtado.github.io/sala-tematica/)
 
 ### 🌳 PyleTree
 
