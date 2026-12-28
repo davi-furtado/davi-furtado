@@ -252,10 +252,10 @@ to the provided data.
 Python desktop app with a graphical interface built on yt-dlp for downloading
 YouTube videos (MP4) or audio (M4A with cover art), individually or as
 playlists, with pasted or file-imported links, organized folders, up to three
-concurrent downloads, cookie support for authenticated content, and a single
-Windows executable bundling FFmpeg.
+concurrent downloads, an interface in Portuguese and English, cookie support for
+authenticated content, and a single Windows executable bundling FFmpeg.
 
-🗣️ Project in English
+🗣️ Project in Portuguese and English
 
 🔗 [View project](https://github.com/davi-furtado/youtube-downloader)
 
