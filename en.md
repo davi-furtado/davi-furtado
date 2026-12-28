@@ -91,7 +91,7 @@ Extended abstract co-authored with Computer Engineering students who hold schola
 - **OBA** (Brazilian Astronomy and Astronautics Olympiad): silver medals in 2024 and 2025, bronze medal in 2026
 - **OBMEP** (Brazilian Public Schools Mathematics Olympiad): regional bronze medal (Rio de Janeiro) and honorable mention in 2025 and 2026
 - **Mentobótica**: student in the IFF Bom Jesus project that combines LEGO robotics, physics, and programming and runs the robot sumo championships ([IFF news story](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/mentobotica-encerra-atividades-de-2026-com-campeonato-de-robos), in Portuguese)
-- **4th Robot Sumo Championship**, at the 13th Mostra do Conhecimento, IFF Bom Jesus (2025): winner in the controlled category and runner-up in the autonomous category with team MOTORHEAD, using a LEGO MINDSTORMS robot
+- **4th Robot Sumo Championship**, at the 13th Mostra do Conhecimento, IFF Bom Jesus (2025): winner in the controlled category and runner-up in the autonomous category as the programmer of team MOTORHEAD, using a LEGO MINDSTORMS robot
 
 ---
 
