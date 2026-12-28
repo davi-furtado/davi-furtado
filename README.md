@@ -175,6 +175,19 @@ professor Everaldo Júnior, para a XIV Mostra do Conhecimento (2026).
 
 🌐 [Acessar site](https://davi-furtado.github.io/sala-tematica/)
 
+### ⛪ Trindade Santa
+
+Site da Comunidade de Aliança Trindade Santa, comunidade católica de Itaperuna
+(RJ), feito com Gabriel de Almeida Dias em Astro, Tailwind CSS e JavaScript.
+Minha parte: a migração para Astro, a publicação automática com GitHub Actions,
+a divisão do CSS e do JavaScript em módulos e o formulário de perguntas.
+
+🗣️ Projeto em português
+
+🔗 [Ver projeto](https://github.com/diasadm8/trindade-santa)
+
+🌐 [Acessar site](https://diasadm8.github.io/trindade-santa/)
+
 ### 🌳 PyleTree
 
 Biblioteca e ferramenta de linha de comando em Python para gerar árvores de

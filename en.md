@@ -171,6 +171,19 @@ with teacher Everaldo Júnior, for the 14th Mostra do Conhecimento (2026).
 
 🌐 [Visit site](https://davi-furtado.github.io/sala-tematica/)
 
+### ⛪ Trindade Santa
+
+Website for Comunidade de Aliança Trindade Santa, a Catholic community in
+Itaperuna, Brazil, made with Gabriel de Almeida Dias using Astro, Tailwind CSS,
+and JavaScript. My part: the move to Astro, automatic publishing with GitHub
+Actions, splitting the CSS and JavaScript into modules, and the question form.
+
+🗣️ Project in Portuguese
+
+🔗 [View project](https://github.com/diasadm8/trindade-santa)
+
+🌐 [Visit site](https://diasadm8.github.io/trindade-santa/)
+
 ### 🌳 PyleTree
 
 A Python library and command-line tool for generating directory trees. It
