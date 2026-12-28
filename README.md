@@ -254,12 +254,12 @@ resultados adaptados aos dados informados.
 ### 📥 YouTube Downloader
 
 Aplicativo desktop em Python com interface gráfica e yt-dlp para baixar vídeos
-(MP4) ou áudios (M4A com capa) do YouTube, individuais ou em playlists, com
-links colados ou importados de arquivo, pastas organizadas, até três downloads
-simultâneos, cookies para conteúdo autenticado e executável único para Windows
-com FFmpeg.
+(MP4) ou áudios (M4A com capa) do YouTube, individuais ou em playlists. A
+interface funciona em português e inglês, com links colados ou importados de
+arquivo, pastas organizadas, até três downloads simultâneos, cookies para
+conteúdo autenticado e executável único para Windows com FFmpeg.
 
-🗣️ Projeto em inglês
+🗣️ Projeto em português e inglês
 
 🔗 [Ver projeto](https://github.com/davi-furtado/youtube-downloader)
 
