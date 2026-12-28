@@ -180,8 +180,6 @@ Actions, splitting the CSS and JavaScript into modules, and the question form.
 
 🗣️ Project in Portuguese
 
-🔗 [View project](https://github.com/diasadm8/trindade-santa)
-
 🌐 [Visit site](https://diasadm8.github.io/trindade-santa/)
 
 ### 🌳 PyleTree
