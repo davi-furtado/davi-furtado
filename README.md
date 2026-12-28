@@ -184,8 +184,6 @@ a divisão do CSS e do JavaScript em módulos e o formulário de perguntas.
 
 🗣️ Projeto em português
 
-🔗 [Ver projeto](https://github.com/diasadm8/trindade-santa)
-
 🌐 [Acessar site](https://diasadm8.github.io/trindade-santa/)
 
 ### 🌳 PyleTree
