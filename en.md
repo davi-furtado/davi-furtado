@@ -203,6 +203,21 @@ Leodanis Pozo Ramos.
 
 📦 [View on PyPI](https://pypi.org/project/pyletree/)
 
+### 🧰 Templates
+
+A command-line tool in JavaScript that asks for the stack and builds the
+project, with Astro, React, plain HTML or Python. It includes a README in two
+languages and, if I want, Docker and publishing to GitHub Pages. The repository
+also keeps my templates and settings. To try it, with Node.js and Git installed:
+
+```bash
+npx github:davi-furtado/templates
+```
+
+🗣️ Project in Portuguese
+
+🔗 [View project](https://github.com/davi-furtado/templates)
+
 ### ⚛️ Physical Algorithm
 
 An educational project that turns physical blocks with ArUco markers into
