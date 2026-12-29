@@ -205,6 +205,21 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 
 📦 [Ver no PyPI](https://pypi.org/project/pyletree/)
 
+### 🧰 Templates
+
+Ferramenta de linha de comando em JavaScript que pergunta a stack e monta o
+projeto, com Astro, React, HTML puro ou Python. Já inclui README em dois idiomas
+e, se eu quiser, Docker e publicação no GitHub Pages. O repositório também
+guarda meus modelos e configurações. Para testar, com o Node.js e o Git instalados:
+
+```bash
+npx github:davi-furtado/templates
+```
+
+🗣️ Projeto em português
+
+🔗 [Ver projeto](https://github.com/davi-furtado/templates)
+
 ### ⚛️ Algoritmo Físico
 
 Projeto educacional que transforma blocos físicos com marcadores ArUco em
