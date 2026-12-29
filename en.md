@@ -208,7 +208,8 @@ Leodanis Pozo Ramos.
 A command-line tool in JavaScript that asks for the stack and builds the
 project, with Astro, React, plain HTML or Python. It includes a README in two
 languages and, if I want, Docker and publishing to GitHub Pages. The repository
-also keeps my templates and settings. To try it, with Node.js and Git installed:
+also keeps my templates and settings. Made entirely with AI, based on my
+repositories and requests. To try it, with Node.js and Git installed:
 
 ```bash
 npx github:davi-furtado/templates

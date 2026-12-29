@@ -210,7 +210,8 @@ ordenação, tamanhos de arquivos e diretórios, saída JSON e uma API Python.
 Ferramenta de linha de comando em JavaScript que pergunta a stack e monta o
 projeto, com Astro, React, HTML puro ou Python. Já inclui README em dois idiomas
 e, se eu quiser, Docker e publicação no GitHub Pages. O repositório também
-guarda meus modelos e configurações. Para testar, com o Node.js e o Git instalados:
+guarda meus modelos e configurações. Todo feito com IA, com base nos meus
+repositórios e pedidos. Para testar, com o Node.js e o Git instalados:
 
 ```bash
 npx github:davi-furtado/templates
