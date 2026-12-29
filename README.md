@@ -1,12 +1,16 @@
-<h1 align="right">👋 Olá, eu sou o Davi!</h1>
+<div align="center">
+
+# 👋 Olá, eu sou o Davi!
+
+🇧🇷 Português | [🇺🇸 English](en.md)
+
+[Meu portfólio](https://davi-furtado.github.io)
+
+</div>
 
 Sou estudante do **3º ano do Curso Técnico em Informática Integrado ao Ensino Médio** no IFF Bom Jesus, onde ingressei em 2025, aprovado em primeiro lugar. Sou full stack e programo principalmente em Python e JavaScript. Gosto de vibe coding e de pesquisar skills e ferramentas novas. Consigo construir o que for preciso com as tecnologias abaixo, mesmo nas que ainda não domino por completo, e com outras que me propuserem.
 
 Tenho inglês nível B2. Sou católico e deficiente visual.
-
-[Meu portfólio aqui](https://davi-furtado.github.io)
-
-[English version here](en.md)
 
 ## 🚀 Tecnologias e ferramentas
 
