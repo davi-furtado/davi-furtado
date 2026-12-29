@@ -1,10 +1,16 @@
-<h1 align="right">👋 Hi, I'm Davi!</h1>
+<div align="center">
+
+# 👋 Hi, I'm Davi!
+
+🇺🇸 English | [🇧🇷 Português](README.md)
+
+[My portfolio](https://davi-furtado.github.io/?lang=en)
+
+</div>
 
 I am a **third-year student in a technical high school program in Information Technology** at IFF Bom Jesus, which I entered in 2025, ranked first in admissions. I work full stack, mostly with Python and JavaScript. I enjoy vibe coding and looking into new skills and tools. I can build whatever is needed with the technologies below, even the ones I have not fully mastered yet, and with others you suggest.
 
 I speak English at B2 level. I am Catholic and visually impaired.
-
-[My portfolio here](https://davi-furtado.github.io/?lang=en)
 
 ## 🚀 Technologies and tools
 
