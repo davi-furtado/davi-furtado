@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Davi!
 
-🇺🇸 English | [🇧🇷 Português](README.md)
+[🇧🇷 Português](README.md) | 🇺🇸 English
 
 [My portfolio](https://davi-furtado.github.io/?lang=en)
 
