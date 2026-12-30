@@ -186,7 +186,10 @@ Actions, splitting the CSS and JavaScript into modules, and the question form.
 
 🗣️ Project in Portuguese
 
-🌐 [Visit site](https://diasadm8.github.io/trindade-santa/)
+The official site is [trindadesanta.com.br](https://trindadesanta.com.br/), but
+the version being updated regularly is the one on GitHub.
+
+🌐 [Official site](https://trindadesanta.com.br/) · [Updated version on GitHub](https://diasadm8.github.io/trindade-santa/)
 
 ### 🌳 PyleTree
 

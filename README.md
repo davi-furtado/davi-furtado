@@ -188,7 +188,10 @@ a divisão do CSS e do JavaScript em módulos e o formulário de perguntas.
 
 🗣️ Projeto em português
 
-🌐 [Acessar site](https://diasadm8.github.io/trindade-santa/)
+O site oficial é o [trindadesanta.com.br](https://trindadesanta.com.br/), mas o
+que está sendo atualizado com frequência é o do GitHub.
+
+🌐 [Site oficial](https://trindadesanta.com.br/) · [Versão atualizada no GitHub](https://diasadm8.github.io/trindade-santa/)
 
 ### 🌳 PyleTree
 
