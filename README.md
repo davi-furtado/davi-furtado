@@ -108,7 +108,7 @@ Resumo expandido em coautoria com bolsistas do projeto Mentobótica, estudantes 
 
 Ambos no IFF Bom Jesus, com Gabriel de Almeida Dias:
 
-- **FastAPI**, na XIV Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
+- **FastAPI: construindo APIs REST com Python**, na XIV Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
 - **Pandas na prática: usando Python para análise de dados**, na XIII Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) e [notícia do IFF](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez)
 
 ---
@@ -253,9 +253,9 @@ sem backend. Feita com Astro, JavaScript, Bootstrap e html2pdf.js.
 
 🌐 [Acessar site](https://davi-furtado.github.io/PDFit/)
 
-### 🚀 Minicurso de FastAPI
+### 🚀 FastAPI: construindo APIs REST com Python
 
-Material prático de introdução a APIs REST, HTTP, JSON e FastAPI, com a
+Material de um minicurso prático de introdução a APIs REST, HTTP, JSON e FastAPI, com a
 construção de uma API de tarefas.
 
 🗣️ Projeto em português

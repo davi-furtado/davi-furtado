@@ -105,7 +105,7 @@ Extended abstract co-authored with Computer Engineering students who hold schola
 
 Both at IFF Bom Jesus, with Gabriel de Almeida Dias:
 
-- **FastAPI**, at the 14th Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
+- **FastAPI: building REST APIs with Python**, at the 14th Mostra do Conhecimento (2026): [material](https://github.com/davi-furtado/minicurso-fastapi)
 - **Pandas in practice: using Python for data analysis**, at the 13th Mostra do Conhecimento (2025): [material](https://github.com/davi-furtado/minicurso-pandas) and [IFF news story](https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/estudante-que-conheceu-o-iff-durante-a-mostra-do-conhecimento-ingressa-na-instituicao-e-ministra-minicurso-pela-primeira-vez) (in Portuguese)
 
 ---
@@ -251,9 +251,9 @@ without a backend. Built with Astro, JavaScript, Bootstrap, and html2pdf.js.
 
 🌐 [Visit site](https://davi-furtado.github.io/PDFit/)
 
-### 🚀 FastAPI Mini-course
+### 🚀 FastAPI: building REST APIs with Python
 
-Hands-on introductory material about REST APIs, HTTP, JSON, and FastAPI,
+Material from a hands-on introductory mini-course about REST APIs, HTTP, JSON, and FastAPI,
 building a task API.
 
 🗣️ Project in Portuguese
