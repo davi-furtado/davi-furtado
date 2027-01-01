@@ -16,35 +16,53 @@ Tenho inglês nível B2. Sou católico e deficiente visual.
 
 ### 💻 Programação e Desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,react" height="48" alt="Python, JavaScript, HTML5, CSS3 e React" />
+<img src="icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+<img src="icons/html5.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+<img src="icons/css3.svg" width="48" height="48" alt="CSS3" title="CSS3" />
+<img src="icons/react.svg" width="48" height="48" alt="React" title="React" />
 
-<img src="https://skillicons.dev/icons?i=bootstrap,fastapi,docker,mui,astro" height="48" alt="Bootstrap, FastAPI, Docker, Material UI e Astro" />
+<img src="icons/bootstrap.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap" />
+<img src="icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
+<img src="icons/sqlalchemy.svg" width="48" height="48" alt="SQLAlchemy" title="SQLAlchemy" />
+<img src="icons/docker.svg" width="48" height="48" alt="Docker" title="Docker" />
+<img src="icons/materialui.svg" width="48" height="48" alt="Material UI" title="Material UI" />
 
-[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)
-![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
+<img src="icons/astro.svg" width="48" height="48" alt="Astro" title="Astro" />
+<img src="icons/jekyll.svg" width="48" height="48" alt="Jekyll" title="Jekyll" />
+
+---
 
 ### 📊 Dados e formatos
 
-- Pandas
-- JSON
-- CSV
-- Markdown
+<img src="icons/pandas.svg" width="48" height="48" alt="Pandas" title="Pandas" />
+<img src="icons/json.svg" width="48" height="48" alt="JSON" title="JSON" />
+<img src="icons/markdown.svg" width="48" height="48" alt="Markdown" title="Markdown" />
+
+Também trabalho com arquivos CSV.
+
+---
 
 ### Bancos de dados
 
-- SQL, aprendido no curso técnico, com contato com MySQL (MariaDB), PostgreSQL e SQLite. Usei MySQL no [Sanduba](https://github.com/davi-furtado/sanduba), trabalho em dupla com Arthur Figueiredo Mozella
+<img src="icons/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL" />
+<img src="icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+<img src="icons/sqlite.svg" width="48" height="48" alt="SQLite" title="SQLite" />
+
+SQL, aprendido no curso técnico, com contato com MySQL (MariaDB), PostgreSQL e SQLite. Usei MySQL no [Sanduba](https://github.com/davi-furtado/sanduba), trabalho em dupla com Arthur Figueiredo Mozella.
+
+---
 
 ### 🛠️ Ferramentas
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" height="48" alt="Git, GitHub e VS Code" />
+<img src="icons/git.svg" width="48" height="48" alt="Git" title="Git" />
+<img src="icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+<img src="icons/vscode.svg" width="48" height="48" alt="VS Code" title="VS Code" />
+<img src="icons/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
+<img src="icons/claudecode.svg" width="48" height="48" alt="Claude Code" title="Claude Code" />
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-
-Além disso, utilizo ferramentas como:
-
-- Notion
-- Obsidian
+<img src="icons/notion.svg" width="48" height="48" alt="Notion" title="Notion" />
+<img src="icons/obsidian.svg" width="48" height="48" alt="Obsidian" title="Obsidian" />
 
 ---
 
@@ -54,21 +72,26 @@ Estou melhorando em React, FastAPI, testes automatizados e GitHub Actions. Gosto
 
 ### Front-end
 
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
-- React
-- Tailwind CSS
-- TypeScript
-- shadcn/ui
-- React Native
+<img src="icons/html5.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+<img src="icons/css3.svg" width="48" height="48" alt="CSS3" title="CSS3" />
+<img src="icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+<img src="icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" />
+<img src="icons/react.svg" width="48" height="48" alt="React" title="React" />
+
+<img src="icons/bootstrap.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap" />
+<img src="icons/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+<img src="icons/shadcn-ui.svg" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
+
+Também estudo React Native.
+
+---
 
 ### Back-end
 
-- Python
-- FastAPI
-- APIs REST
+<img src="icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
+
+Também estudo APIs REST.
 
 ---
 
